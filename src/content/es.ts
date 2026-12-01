@@ -214,7 +214,7 @@ export const es = {
     {
       titulo: "En guagua (autobús)",
       texto:
-        "La línea 6 de Tiadhe conecta el aeropuerto y Puerto del Rosario con Corralejo en algo más de una hora, con salidas frecuentes durante el día. La línea 8 es la directa Puerto del Rosario–Corralejo. El billete cuesta unos 3-4 € y se paga al conductor.",
+        "Desde el aeropuerto, toma la línea 3 de Tiadhe hasta Puerto del Rosario y enlaza allí con la línea 6 hacia Corralejo. La línea 8 conecta Corralejo con El Cotillo.",
     },
     {
       titulo: "Ferry a Lanzarote e Isla de Lobos",
